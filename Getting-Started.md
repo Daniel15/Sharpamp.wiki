@@ -60,4 +60,4 @@ Now, start Winamp, and if everything worked, your message box should be shown wh
 Also, if you open the Winamp preferences dialog and click on the _Plugins → General Purpose_ section, you should notice that your plugin is listed:  
 ![Winamp plugin manager](http://stuff.dan.cx/images/projects/sharpamp/winamppreferences.png)
 
-That's all there is to it! For a more complicated example, take a look at the [HelloWorldGUI] sample application that comes with Sharpamp. Happy coding!
+That's all there is to it! For a more complicated example, take a look at the [HelloWorldGUI](https://github.com/Daniel15/Sharpamp/wiki/HelloWorldGUI) sample application that comes with Sharpamp. Happy coding!
