@@ -1,6 +1,7 @@
 You've made your plugin but you want to make a configuration window, using Windows Forms. Easy!
 
-First you create a Windows Form with the steps from this screenshot
+# Setting up the window
+First, you create a Windows Form with the steps from this screenshot
 
 ![](https://i.imgur.com/9zBw343.png)
 
