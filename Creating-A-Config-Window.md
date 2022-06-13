@@ -26,3 +26,5 @@ public override void Config(){
         f1.Show();
 }
 ```
+
+Now build the project/solution, copy the plugin and its files (if you don't know what files you have to copy and where to place them, read [this](https://github.com/Daniel15/Sharpamp/wiki/Getting-Started#deployment) ) and fire up Winamp! Go to preferences -> Plug-ins -> General Purpose and press "Configure" to your plug-in.
